@@ -4,7 +4,7 @@
   <id>http://localhost:4000/</id>
   <title>Margot Teunisse</title>
   <subtitle></subtitle>
-  <updated>2026-08-20T09:37:29+02:00</updated>
+  <updated>2026-12-03T17:26:35+01:00</updated>
   <author>
     <name>Margot Teunisse</name>
     <uri>http://localhost:4000/</uri>
@@ -17,6 +17,36 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>Detangling the Version History for my LangLearner App</title>
+    <link href="http://localhost:4000/posts/detangling-the-version-history-for-my-langlearner-app/" rel="alternate" type="text/html" title="Detangling the Version History for my LangLearner App" />
+    <published>2026-12-03T00:00:00+01:00</published>
+  
+    <updated>2026-12-03T00:00:00+01:00</updated>
+  
+    <id>http://localhost:4000/posts/detangling-the-version-history-for-my-langlearner-app/</id>
+    <content type="text/html" src="http://localhost:4000/posts/detangling-the-version-history-for-my-langlearner-app/" />
+    <author>
+      <name>Margot Teunisse</name>
+    </author>
+
+  
+    
+    <category term="langlearner-app" />
+    
+    <category term="test-driven-design" />
+    
+    <category term="git" />
+    
+    <category term="version-management" />
+    
+  
+
+  <summary>This is the fourth part in a series where I build a language learning app using Java and Spring Boot. Please see this post for an overview of the project.  Over the past few months, I’ve continued to work on LangLearner. Yet, as I experimented with new features, I ran into an issue: with all these features being on the same branch, I found it more and more difficult to isolate them or write abo...</summary>
+
+  </entry>
 
   
   <entry>
@@ -116,7 +146,7 @@
     <link href="http://localhost:4000/posts/building-a-language-learning-application-with-java-and-spring-boot/" rel="alternate" type="text/html" title="Building a Language Learning App with Java and Spring Boot" />
     <published>2026-07-08T10:37:00+02:00</published>
   
-    <updated>2026-07-02T15:51:17+02:00</updated>
+    <updated>2026-12-03T16:35:04+01:00</updated>
   
     <id>http://localhost:4000/posts/building-a-language-learning-application-with-java-and-spring-boot/</id>
     <content type="text/html" src="http://localhost:4000/posts/building-a-language-learning-application-with-java-and-spring-boot/" />
