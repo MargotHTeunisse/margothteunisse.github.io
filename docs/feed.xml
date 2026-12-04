@@ -1,17 +1,17 @@
 
 
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <id>http://localhost:4000/</id>
+  <id>/</id>
   <title>Margot Teunisse</title>
   <subtitle></subtitle>
-  <updated>2026-12-03T17:26:35+01:00</updated>
+  <updated>2026-12-04T13:41:56+01:00</updated>
   <author>
     <name>Margot Teunisse</name>
-    <uri>http://localhost:4000/</uri>
+    <uri>/</uri>
   </author>
-  <link rel="self" type="application/atom+xml" href="http://localhost:4000/feed.xml"/>
+  <link rel="self" type="application/atom+xml" href="/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en"
-    href="http://localhost:4000/"/>
+    href="/"/>
   <generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator>
   <rights> © 2026 Margot Teunisse </rights>
   <icon>/assets/img/favicons/favicon.ico</icon>
@@ -21,13 +21,13 @@
   
   <entry>
     <title>Detangling the Version History for my LangLearner App</title>
-    <link href="http://localhost:4000/posts/detangling-the-version-history-for-my-langlearner-app/" rel="alternate" type="text/html" title="Detangling the Version History for my LangLearner App" />
+    <link href="/posts/detangling-the-version-history-for-my-langlearner-app/" rel="alternate" type="text/html" title="Detangling the Version History for my LangLearner App" />
     <published>2026-12-03T00:00:00+01:00</published>
   
-    <updated>2026-12-03T00:00:00+01:00</updated>
+    <updated>2026-12-04T13:41:28+01:00</updated>
   
-    <id>http://localhost:4000/posts/detangling-the-version-history-for-my-langlearner-app/</id>
-    <content type="text/html" src="http://localhost:4000/posts/detangling-the-version-history-for-my-langlearner-app/" />
+    <id>/posts/detangling-the-version-history-for-my-langlearner-app/</id>
+    <content type="text/html" src="/posts/detangling-the-version-history-for-my-langlearner-app/" />
     <author>
       <name>Margot Teunisse</name>
     </author>
@@ -51,13 +51,13 @@
   
   <entry>
     <title>Building a web API for LangLearner with Spring MVC and Spring Boot</title>
-    <link href="http://localhost:4000/posts/building-a-web-api-for-langlearner-with-spring-boot-and-javascript/" rel="alternate" type="text/html" title="Building a web API for LangLearner with Spring MVC and Spring Boot" />
+    <link href="/posts/building-a-web-api-for-langlearner-with-spring-boot-and-javascript/" rel="alternate" type="text/html" title="Building a web API for LangLearner with Spring MVC and Spring Boot" />
     <published>2026-08-05T17:04:00+02:00</published>
   
     <updated>2026-08-06T13:02:04+02:00</updated>
   
-    <id>http://localhost:4000/posts/building-a-web-api-for-langlearner-with-spring-boot-and-javascript/</id>
-    <content type="text/html" src="http://localhost:4000/posts/building-a-web-api-for-langlearner-with-spring-boot-and-javascript/" />
+    <id>/posts/building-a-web-api-for-langlearner-with-spring-boot-and-javascript/</id>
+    <content type="text/html" src="/posts/building-a-web-api-for-langlearner-with-spring-boot-and-javascript/" />
     <author>
       <name>Margot Teunisse</name>
     </author>
@@ -81,13 +81,13 @@
   
   <entry>
     <title>Converting my Language Learning App to Spring Boot</title>
-    <link href="http://localhost:4000/posts/converting-my-langlearner-app-to-spring-boot/" rel="alternate" type="text/html" title="Converting my Language Learning App to Spring Boot" />
+    <link href="/posts/converting-my-langlearner-app-to-spring-boot/" rel="alternate" type="text/html" title="Converting my Language Learning App to Spring Boot" />
     <published>2026-07-15T11:07:00+02:00</published>
   
     <updated>2026-07-02T15:51:17+02:00</updated>
   
-    <id>http://localhost:4000/posts/converting-my-langlearner-app-to-spring-boot/</id>
-    <content type="text/html" src="http://localhost:4000/posts/converting-my-langlearner-app-to-spring-boot/" />
+    <id>/posts/converting-my-langlearner-app-to-spring-boot/</id>
+    <content type="text/html" src="/posts/converting-my-langlearner-app-to-spring-boot/" />
     <author>
       <name>Margot Teunisse</name>
     </author>
@@ -111,13 +111,13 @@
   
   <entry>
     <title>A Console App for Language Learning with Domain-Driven and Test-Driven Design</title>
-    <link href="http://localhost:4000/posts/a-console-app-for-language-learning-with-domain-driven-and-test-driven-design/" rel="alternate" type="text/html" title="A Console App for Language Learning with Domain-Driven and Test-Driven Design" />
+    <link href="/posts/a-console-app-for-language-learning-with-domain-driven-and-test-driven-design/" rel="alternate" type="text/html" title="A Console App for Language Learning with Domain-Driven and Test-Driven Design" />
     <published>2026-07-08T10:38:00+02:00</published>
   
     <updated>2026-07-08T10:37:00+02:00</updated>
   
-    <id>http://localhost:4000/posts/a-console-app-for-language-learning-with-domain-driven-and-test-driven-design/</id>
-    <content type="text/html" src="http://localhost:4000/posts/a-console-app-for-language-learning-with-domain-driven-and-test-driven-design/" />
+    <id>/posts/a-console-app-for-language-learning-with-domain-driven-and-test-driven-design/</id>
+    <content type="text/html" src="/posts/a-console-app-for-language-learning-with-domain-driven-and-test-driven-design/" />
     <author>
       <name>Margot Teunisse</name>
     </author>
@@ -143,13 +143,13 @@
   
   <entry>
     <title>Building a Language Learning App with Java and Spring Boot</title>
-    <link href="http://localhost:4000/posts/building-a-language-learning-application-with-java-and-spring-boot/" rel="alternate" type="text/html" title="Building a Language Learning App with Java and Spring Boot" />
+    <link href="/posts/building-a-language-learning-application-with-java-and-spring-boot/" rel="alternate" type="text/html" title="Building a Language Learning App with Java and Spring Boot" />
     <published>2026-07-08T10:37:00+02:00</published>
   
     <updated>2026-12-03T16:35:04+01:00</updated>
   
-    <id>http://localhost:4000/posts/building-a-language-learning-application-with-java-and-spring-boot/</id>
-    <content type="text/html" src="http://localhost:4000/posts/building-a-language-learning-application-with-java-and-spring-boot/" />
+    <id>/posts/building-a-language-learning-application-with-java-and-spring-boot/</id>
+    <content type="text/html" src="/posts/building-a-language-learning-application-with-java-and-spring-boot/" />
     <author>
       <name>Margot Teunisse</name>
     </author>
